@@ -1,6 +1,6 @@
 {
 	"name": "tsds",
-	"version": "1.2.27",
+	"version": "1.2.28",
 	"description": "CLI wrapper for ts-dev-stack",
 	"keywords": [
 		"tsds",
